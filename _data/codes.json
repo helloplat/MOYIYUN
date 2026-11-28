@@ -13,5 +13,14 @@
       }
     ],
     "createdAt": 1794038039085
+  },
+  "MOYIKJ9GI77KJ": {
+    "code": "MOYIKJ9GI77KJ",
+    "gb": 100,
+    "limit": 1,
+    "repeat": false,
+    "enabled": true,
+    "used": [],
+    "createdAt": 1795864269710
   }
 }
