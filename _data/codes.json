@@ -17,10 +17,10 @@
   "MOYIKJ9GI77KJ": {
     "code": "MOYIKJ9GI77KJ",
     "gb": 100,
-    "limit": 1,
+    "limit": 100,
     "repeat": false,
     "enabled": true,
     "used": [],
-    "createdAt": 1795864269710
+    "createdAt": 1795864329159
   }
 }
