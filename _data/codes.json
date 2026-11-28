@@ -19,7 +19,7 @@
     "gb": 100,
     "limit": 100,
     "repeat": false,
-    "enabled": true,
+    "enabled": false,
     "used": [],
     "createdAt": 1795864329159
   }
