@@ -3,8 +3,8 @@
     "password": "f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae",
     "phone": "13868524123",
     "createdAt": 1793720277149,
-    "plan": "free",
-    "vipExpire": 1801499601945,
+    "plan": "vip10",
+    "vipExpire": 1804091601945,
     "unlimited": false,
     "realName": "云预制实名",
     "idCard": "330325198809217891",
@@ -20,9 +20,9 @@
     "noticedAt": 1793956067731,
     "bonus": 224412041216,
     "lastCheckin": "2026-11-30",
-    "memo": "海羽-1386",
-    "memoPlan": "vip10",
-    "memoAt": 1796024065849,
+    "memo": null,
+    "memoPlan": null,
+    "memoAt": null,
     "lotteryLog": [
       {
         "t": 1794038077558,
