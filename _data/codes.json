@@ -20,7 +20,13 @@
     "limit": 100,
     "repeat": false,
     "enabled": true,
-    "used": [],
+    "used": [
+      {
+        "user": "111",
+        "at": 1796024176355,
+        "gb": 100
+      }
+    ],
     "createdAt": 1795864329159
   }
 }
