@@ -77,6 +77,6 @@
     "createdAt": 1796136512555,
     "plan": "free",
     "vipExpire": 0,
-    "bonus": 0
+    "bonus": 10737418240000
   }
 }
