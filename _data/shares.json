@@ -135,5 +135,13 @@
     "size": 827048,
     "at": 1796136378279,
     "hits": 1
+  },
+  "TYS3TWWN": {
+    "user": "111",
+    "path": "_share_test.txt",
+    "name": "_share_test.txt",
+    "size": 126,
+    "at": 1796537779056,
+    "hits": 0
   }
 }
