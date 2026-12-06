@@ -135,37 +135,5 @@
     "size": 827048,
     "at": 1796136378279,
     "hits": 1
-  },
-  "B2KTN8BT": {
-    "user": "111",
-    "path": "_share_test.txt",
-    "name": "_share_test.txt",
-    "size": 126,
-    "at": 1796534676593,
-    "hits": 1
-  },
-  "B33TXH8C": {
-    "user": "111",
-    "path": "_share_test.txt",
-    "name": "_share_test.txt",
-    "size": 126,
-    "at": 1796534681226,
-    "hits": 0
-  },
-  "6UV43UFB": {
-    "user": "111",
-    "path": "_share_test.txt",
-    "name": "_share_test.txt",
-    "size": 126,
-    "at": 1796534704169,
-    "hits": 0
-  },
-  "34LLZSDC": {
-    "user": "111",
-    "path": "_share_test.txt",
-    "name": "_share_test.txt",
-    "size": 126,
-    "at": 1796534707103,
-    "hits": 0
   }
 }
