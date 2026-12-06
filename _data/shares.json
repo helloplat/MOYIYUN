@@ -151,5 +151,13 @@
     "size": 126,
     "at": 1796534681226,
     "hits": 0
+  },
+  "6UV43UFB": {
+    "user": "111",
+    "path": "_share_test.txt",
+    "name": "_share_test.txt",
+    "size": 126,
+    "at": 1796534704169,
+    "hits": 0
   }
 }
