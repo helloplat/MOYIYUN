@@ -194,5 +194,24 @@
     "handledAt": 1796136022295,
     "punish": null,
     "punishNote": null
+  },
+  {
+    "id": "f2e03206ce13d1",
+    "type": "ad",
+    "slot": "main",
+    "adContent": "TESTAD-XYZ",
+    "username": "111",
+    "planKey": "ad-main",
+    "planName": "广告位·首页抽奖下方",
+    "price": 20,
+    "payer": "",
+    "orderNo": "",
+    "amount": "20",
+    "memo": "",
+    "status": "pending",
+    "createdAt": 1796534571985,
+    "handledAt": null,
+    "punish": null,
+    "punishNote": null
   }
 ]
