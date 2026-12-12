@@ -167,5 +167,13 @@
     "size": 126,
     "at": 1797042028194,
     "hits": 0
+  },
+  "NWFAB7M6": {
+    "user": "111",
+    "path": "_share_test.txt",
+    "name": "_share_test.txt",
+    "size": 126,
+    "at": 1797042583423,
+    "hits": 0
   }
 }
