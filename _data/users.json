@@ -88,6 +88,7 @@
     "createdAt": 1797592387215,
     "plan": "free",
     "vipExpire": 0,
-    "bonus": 0
+    "bonus": 1073741824,
+    "lastCheckin": "2026-12-18"
   }
 }
