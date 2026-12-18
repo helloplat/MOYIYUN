@@ -1,6 +1,15 @@
 {
   "shareopen": [],
-  "main": [],
+  "main": [
+    {
+      "id": "1f1e11c1d8139f",
+      "user": "111",
+      "content": "MOYIYUN有公开网站API（本服务器开放版）网址：https://api.wbuild.top/可以找站主申请自己的内嵌网站，在api.wbuild.top/sq/biaoge.docx下载后填上个人信息发到邮箱xingyunji123@hotmail.com，在api.wbuild.top/sq/jieguo.docx中查看结果",
+      "at": 1797592191903,
+      "expireAt": 1800184191903,
+      "status": "pending"
+    }
+  ],
   "share": [
     {
       "id": "cb5dba687a765c",
